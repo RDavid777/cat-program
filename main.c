@@ -4,10 +4,10 @@
 #include "file.h"
 
 void usage(char *prg) {
-  printf("Usage %s <filename to cat>\n", prg)
+  printf("Usage %s <filename to cat>\n", prg);
 }
 
-int main(int argc, char argv[])
+int main(int argc, char *argv[])
 {
   printf("Print a file\n");
 
